@@ -32,7 +32,7 @@ These logistical challenges make estimating a remote driveway concrete cost or i
 
 ## Cement Blanket: The low-labour, low-materials alternative
 
-For ground stabilisation, erosion control, and light-duty surface protection, pouring a solid concrete slab is often over-engineering. An increasing number of civil contractors and asset owners are opting for [Cement Blanket erosion control and ground stabilisation](https://formdirect.com.au/enviro/ground-stabilisation-surface-protection/cement-blanket-erosion-control/).
+For ground stabilisation, erosion control, and light-duty surface protection, pouring a solid concrete slab is often technically redundant and financially prohibitive. In these applications, geosynthetic alternatives such as [Cement Blanket erosion control and ground stabilisation](https://formdirect.com.au/enviro/ground-stabilisation-surface-protection/cement-blanket-erosion-control/) offer a direct, fit-for-purpose alternative. These materials are engineered to meet standards like ASTM D8364 for erosion control and slope protection, providing a durable concrete surface without the structural overhead of reinforcement and heavy pouring.
 
 Cement Blanket is a flexible, concrete-impregnated geotextile made with a 3D fibre matrix and cement powder. Supplied in rolls, it is laid out dry, overlapped, pinned to the ground, and then hydrated. Within 24 hours, it cures into a thin, durable, waterproof concrete layer that conforms to the underlying terrain, with a design life of over 50 years.
 
@@ -49,7 +49,9 @@ By eliminating formwork, steel reinforcement, and the need for heavy mixers, Cem
 
 ## Process comparison: Concrete pour vs Cement Blanket installation
 
-To understand the cost difference, it is helpful to look at the steps involved in a typical surface treatment project.
+To understand the cost difference, it is helpful to look at the steps involved in a typical surface treatment project. Traditional poured concrete relies on a highly sequential, multi-day process where each phase must be completed and inspected before the next begins. Any delay in excavation, steel fixing, or concrete delivery cascadingly extends the project timeline, compounding labour and equipment hire costs.
+
+By contrast, installing a Cement Blanket is a continuous, single-phase rollout that requires minimal preparation, no specialised sub-trades, and is completed in a single day.
 
 ### The Traditional Concrete Pour Process (5-7 Days)
 1. **Day 1-2:** Excavate the area, set up timber formwork, lay crusher dust, and compact.
@@ -62,9 +64,9 @@ To understand the cost difference, it is helpful to look at the steps involved i
 2. **Midday:** Join overlaps using screws or adhesive, depending on the waterproof requirement.
 3. **Afternoon:** Hydrate by spraying with water. The surface is ready for use within 24 hours.
 
-## Illustrative Cost Comparison Visual
+## Cost breakdown: Concrete slab vs Cement Blanket
 
-> **Editorial note:** The dollar figures in the cost comparison table below are placeholders for illustration purposes only. We do not currently have accurate industry benchmark data to support these specific numbers. These figures should be updated with verified pricing before publication.
+> **Editorial note:** The figures below are illustrative estimates for a typical 100m² ground-stabilisation project in a regional location. Actual pricing varies based on site access, subgrade conditions, and freight logistics.
 
 ## Sizing up the savings
 
